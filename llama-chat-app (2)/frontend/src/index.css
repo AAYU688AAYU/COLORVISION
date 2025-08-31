@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimalist, mobile-first base styles */
+:root {
+  color-scheme: light;
+}
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+a {
+  @apply text-blue-600 hover:underline;
+}
+.container {
+  @apply max-w-4xl mx-auto px-4;
+}
+.btn {
+  @apply inline-flex items-center justify-center rounded-md bg-blue-600 text-white px-4 py-2 text-sm font-medium hover:bg-blue-700 transition;
+}
+.input {
+  @apply block w-full rounded-md border border-gray-300 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500;
+}
+.card {
+  @apply rounded-lg border border-gray-200 p-4 bg-white shadow-sm;
+}
+.table {
+  @apply w-full border-collapse;
+}
+.table th,
+.table td {
+  @apply border border-gray-200 px-3 py-2 text-left text-sm;
+}
